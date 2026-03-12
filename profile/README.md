@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-<a href="https://kwevidienes.github.io/.github/liquidtext">
+<a href="https://swaffordnoora.github.io/.github/liquidtext-document-analysis">
 <img src="https://img.shields.io/badge/Download_LiquidText_for_Mac-darkblue?style=for-the-badge&logo=apple" alt="Download LiquidText for Mac">
 </a>
 </div>
